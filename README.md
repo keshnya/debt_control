@@ -61,10 +61,10 @@
 
 ### Вариант А — GitHub Pages (бесплатно, быстро)
 ```bash
-# Создать репозиторий на GitHub
-# Загрузить index.html
-# Settings → Pages → Source: main branch
-# URL будет: https://username.github.io/repo-name/
+# Репозиторий уже на GitHub: https://github.com/keshnya/debt_control
+# Settings → Pages → Source: Deploy from a branch → main → / (root)
+# URL: https://keshnya.github.io/debt_control/
+# WEBAPP_URL: https://keshnya.github.io/debt_control/index.html
 ```
 
 ### Вариант Б — Ваш VPS (Hetzner)
