@@ -1,0 +1,15 @@
+[Unit]
+Description=Debt Control Telegram Bot
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/debt_control
+ExecStart=/opt/debt_control/venv/bin/python bot.py
+Restart=always
+RestartSec=10
+Environment=PATH=/opt/debt_control/venv/bin
+
+[Install]
+WantedBy=multi-user.target
